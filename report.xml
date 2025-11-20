@@ -1,0 +1,2287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SASReport xmlns="http://www.sas.com/sasreportmodel/bird-4.50.0" label="Community Grants" features="promptModelV2" implicitInteractions="reportPrompt sectionPrompt sectionLink" createdLocale="en_US" createdVersion="4.36.0" dateCreated="2024-08-22T21:42:50Z" dateModified="2025-10-17T19:57:15Z" createdApplication="SAS Visual Analytics 2020" lastModifiedApplication="SAS Visual Analytics 2025.03" nextUniqueNameIndex="5374">
+	<Results>
+		<Result ref="dd5117" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:07:55.006Z">
+			<Variables>
+				<NumericVariable format="MMYY8" usage="categorical" label="Start Payment Date" ref="bi5178" varname="bi5178" column="c0"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="date" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi5178" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="false" availableRowCount="15" contentKey="62FHBZMIXUUUGAI5ABECQNQAMRNFIWER" size="120" format="CSV" rowCount="15" grandTotal="false" dataLayout="minimal"><![CDATA[23589.0
+23620.0
+23650.0
+23681.0
+23711.0
+23742.0
+23773.0
+23801.0
+23832.0
+23862.0
+23893.0
+23923.0
+23954.0
+23985.0
+24015.0
+]]></Data>
+		</Result>
+		<Result ref="dd5123" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:07:55.006Z">
+			<Variables>
+				<NumericVariable format="MMYY8" usage="categorical" label="End Payment Date" ref="bi5179" varname="bi5179" column="c0"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="date" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi5179" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="false" availableRowCount="15" contentKey="62FHBZMIXUUUGAI5ABECQNQAMRNFIWER" size="120" format="CSV" rowCount="15" grandTotal="false" dataLayout="minimal"><![CDATA[23589.0
+23620.0
+23650.0
+23681.0
+23711.0
+23742.0
+23773.0
+23801.0
+23832.0
+23862.0
+23893.0
+23923.0
+23954.0
+23985.0
+24015.0
+]]></Data>
+		</Result>
+		<Result ref="dd5098" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Grant Cycle" ref="bi5095" varname="bi5095" column="c0"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="9" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi5095" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="false" availableRowCount="1" contentKey="BABUP5JQY5QKRJ43XNKKWVMGOH4MVTRR" size="10" format="CSV" rowCount="1" grandTotal="false" dataLayout="minimal"><![CDATA["Cycle 1"
+]]></Data>
+		</Result>
+		<Result ref="dd2208" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Project Strategy" ref="bi4595" varname="bi4595" column="c0"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi4595" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="true" availableRowCount="6" contentKey="PK5NU2HEB2OS2GVEP74ZKC2TAPWWPCW7" size="12" format="CSV" rowCount="6" grandTotal="false" dataLayout="minimal"><![CDATA[0
+1
+2
+3
+4
+5
+]]></Data>
+			<StringTable contentKey="XX536N5J7BXBHP6MMAHCXXIPPKAVBV5L" size="116" format="CSV" rowCount="6"><![CDATA["Education & Training"
+"Harm Reduction"
+"Primary Prevention"
+"Recovery Support"
+"Research & Evaluation"
+"Treatment"
+]]></StringTable>
+		</Result>
+		<Result ref="dd5069" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Vendor Name" ref="bi5066" varname="bi5066" column="c0"/>
+				<StringVariable label="Grant Cycle" ref="bi5369" varname="bi5369" column="c1"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi5066" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<DataFile contentKey="F4FVLKWYRD7GGUIZNHEV3I6FVMUYREH7" size="488" format="CSV" rowCount="83" grandTotal="false" dataLayout="partiallyAggregated" file="dd5069.csv" isIndexed="true" availableRowCount="83"/>
+			<StringTableFile contentKey="JHX6D34GB4RJZVZKMQ4IA5EQFZFI4YME" size="2489" format="CSV" rowCount="84" file="dd5069index.csv"/>
+		</Result>
+		<Result ref="dd5075" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Project Strategy" ref="bi5072" varname="bi5072" column="c0"/>
+				<StringVariable label="Vendor Name" ref="bi5370" varname="bi5370" column="c1"/>
+				<StringVariable label="Grant Cycle" ref="bi5371" varname="bi5371" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi5072" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<DataFile contentKey="UKJ6762ZDBHTBKHLR4RHYHYZ47MMNDEX" size="881" format="CSV" rowCount="99" grandTotal="false" dataLayout="partiallyAggregated" file="dd5075.csv" isIndexed="true" availableRowCount="99"/>
+			<StringTableFile contentKey="WSO3IX6FFJS3IZHHJ7DMASYXMXTK7X2R" size="2605" format="CSV" rowCount="90" file="dd5075index.csv"/>
+		</Result>
+		<Result ref="dd2232" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Vendor Name" ref="bi4593" varname="bi4593" column="c0"/>
+				<StringVariable label="Project Strategy" ref="bi5346" varname="bi5346" column="c1"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi4593" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<DataFile contentKey="UKME3WVQ22QCMVK4CFNDJP3UWVIM5MMR" size="584" format="CSV" rowCount="99" grandTotal="false" dataLayout="partiallyAggregated" file="dd2232.csv" isIndexed="true" availableRowCount="99"/>
+			<StringTableFile contentKey="3OYXBNEURSCBCC3XN6SFNFTUXATJQNSC" size="2595" format="CSV" rowCount="89" file="dd2232index.csv"/>
+		</Result>
+		<Result ref="dd3299" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="State Grand Division" ref="bi3819" varname="bi3819" column="c0"/>
+				<StringVariable label="Project Strategy" ref="bi5356" varname="bi5356" column="c1"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<StringColumn maxLength="1" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi3819" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="true" availableRowCount="19" contentKey="GH54F4KT74NDHLIRR2BWNHJMVIQPHBMW" size="76" format="CSV" rowCount="19" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[0,1
+0,2
+0,4
+0,5
+0,8
+3,1
+3,2
+3,4
+3,5
+3,6
+3,8
+7,1
+7,2
+7,4
+7,5
+7,6
+7,8
+9,2
+9,8
+]]></Data>
+			<StringTable contentKey="AL7SW23CYCFHWZUNIGMIFM7YBF5V5MSC" size="151" format="CSV" rowCount="10"><![CDATA["East"
+"Education & Training"
+"Harm Reduction"
+"Middle"
+"Primary Prevention"
+"Recovery Support"
+"Research & Evaluation"
+"Statewide"
+"Treatment"
+"West"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2237" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="State Grand Division" ref="bi5347" varname="bi5347" column="c0"/>
+				<StringVariable label="Vendor Name" ref="bi5348" varname="bi5348" column="c1"/>
+				<StringVariable label="Project Strategy" ref="bi5349" varname="bi5349" column="c2"/>
+				<NumericVariable format="COMMA12." usage="quantitative" definedAggregation="totalCount" label="Project Count" ref="bi3821" varname="bi3821" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="totalCount"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi3821" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="QLBRDJMKM7T35MLD3ZU5PRCJQO7B26RT" size="1316" format="CSV" rowCount="102" grandTotal="false" dataLayout="partiallyAggregated" file="dd2237.csv" isIndexed="true" availableRowCount="102"/>
+			<StringTableFile contentKey="PFM5FXHZ3WEAFW56XKUVCXGRW63MKGWE" size="2630" format="CSV" rowCount="93" file="dd2237index.csv"/>
+		</Result>
+		<Result ref="dd2276" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Project Name" ref="bi3826" varname="bi3826" column="c0"/>
+				<StringVariable label="State Grand Division" ref="bi3828" varname="bi3828" column="c1"/>
+				<NumericVariable format="COMMA4." usage="quantitative" definedAggregation="sum" label="Number of Payments Made" ref="bi3829" varname="bi3829" column="c2"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Amount Paid" ref="bi3830" varname="bi3830" column="c3"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Approved Funding" ref="bi3831" varname="bi3831" column="c4"/>
+				<NumericVariable format="PERCENT12.1" usage="quantitative" definedAggregation="sum" label="Percent Spent" ref="bi3832" varname="bi3832" column="c5"/>
+				<NumericVariable format="BEST12." usage="quantitative" definedAggregation="sum" label="Years" ref="bi3833" varname="bi3833" column="c6"/>
+				<StringVariable label="Vendor Name" ref="bi4592" varname="bi4592" column="c7"/>
+				<StringVariable label="Project Strategy" ref="bi4594" varname="bi4594" column="c8"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="3" colname="c0" encoding="text"/>
+				<StringColumn maxLength="3" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<NumericColumn dataType="double" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<NumericColumn dataType="double" colname="c6" encoding="text"/>
+				<StringColumn maxLength="3" colname="c7" encoding="text"/>
+				<StringColumn maxLength="3" colname="c8" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi4592" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<DataFile contentKey="QLQ7A4SQHA7TMYUROTTQVEGIC74EZAFF" size="7205" format="CSV" rowCount="113" grandTotal="false" dataLayout="minimal" file="dd2276.csv" isIndexed="true" availableRowCount="113"/>
+			<StringTableFile contentKey="KKAOOIGZPQCOJKWHJIOLUFECHPJ5ECUS" size="8948" format="CSV" rowCount="204" file="dd2276index.csv"/>
+		</Result>
+		<Result ref="dd2244" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="State Grand Division" ref="bi5350" varname="bi5350" column="c0"/>
+				<StringVariable label="Vendor Name" ref="bi5351" varname="bi5351" column="c1"/>
+				<StringVariable label="Project Strategy" ref="bi5352" varname="bi5352" column="c2"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Approved Funding" ref="bi3822" varname="bi3822" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi3822" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="ZECF6TLHMLIJ6MFKPZUXGPILPBKQOJOV" size="1883" format="CSV" rowCount="102" grandTotal="false" dataLayout="partiallyAggregated" file="dd2244.csv" isIndexed="true" availableRowCount="102"/>
+			<StringTableFile contentKey="PFM5FXHZ3WEAFW56XKUVCXGRW63MKGWE" size="2630" format="CSV" rowCount="93" file="dd2244index.csv"/>
+		</Result>
+		<Result ref="dd2251" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="State Grand Division" ref="bi5353" varname="bi5353" column="c0"/>
+				<StringVariable label="Vendor Name" ref="bi5354" varname="bi5354" column="c1"/>
+				<StringVariable label="Project Strategy" ref="bi5355" varname="bi5355" column="c2"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Amount Paid" ref="bi3823" varname="bi3823" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi3823" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="GIBN4NN4LNGN5Q52BFBYWMC4MVDTCD7N" size="2208" format="CSV" rowCount="102" grandTotal="false" dataLayout="partiallyAggregated" file="dd2251.csv" isIndexed="true" availableRowCount="102"/>
+			<StringTableFile contentKey="PFM5FXHZ3WEAFW56XKUVCXGRW63MKGWE" size="2630" format="CSV" rowCount="93" file="dd2251index.csv"/>
+		</Result>
+		<Result ref="dd3572" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="State Grand Division" ref="bi5357" varname="bi5357" column="c0"/>
+				<StringVariable label="Vendor Name" ref="bi5358" varname="bi5358" column="c1"/>
+				<StringVariable label="Project Strategy" ref="bi5359" varname="bi5359" column="c2"/>
+				<NumericVariable format="COMMA4." usage="quantitative" definedAggregation="sum" label="Number of Payments Made" ref="bi3824" varname="bi3824" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi3824" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="MBBZCVP34HSR5MHMJ4YUZPHX54BHYINC" size="1392" format="CSV" rowCount="102" grandTotal="false" dataLayout="partiallyAggregated" file="dd3572.csv" isIndexed="true" availableRowCount="102"/>
+			<StringTableFile contentKey="PFM5FXHZ3WEAFW56XKUVCXGRW63MKGWE" size="2630" format="CSV" rowCount="93" file="dd3572index.csv"/>
+		</Result>
+		<Result ref="dd5032" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Vendor Name" ref="bi5360" varname="bi5360" column="c0"/>
+				<StringVariable label="Project Strategy" ref="bi5361" varname="bi5361" column="c1"/>
+				<StringVariable label="Grant Cycle" ref="bi5362" varname="bi5362" column="c2"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Amount Paid" ref="bi5033" varname="bi5033" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi5033" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="7MOT4M5323HTETSTJ5E7WSIFZIU7YLPI" size="2133" format="CSV" rowCount="99" grandTotal="false" dataLayout="partiallyAggregated" file="dd5032.csv" isIndexed="true" availableRowCount="99"/>
+			<StringTableFile contentKey="WSO3IX6FFJS3IZHHJ7DMASYXMXTK7X2R" size="2605" format="CSV" rowCount="90" file="dd5032index.csv"/>
+		</Result>
+		<Result ref="dd5039" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Vendor Name" ref="bi5363" varname="bi5363" column="c0"/>
+				<StringVariable label="Project Strategy" ref="bi5364" varname="bi5364" column="c1"/>
+				<StringVariable label="Grant Cycle" ref="bi5365" varname="bi5365" column="c2"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Approved Funding" ref="bi5040" varname="bi5040" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi5040" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="5HIJZQZSNZT63GMY7DW4LMDTYWDRGTQV" size="1828" format="CSV" rowCount="99" grandTotal="false" dataLayout="partiallyAggregated" file="dd5039.csv" isIndexed="true" availableRowCount="99"/>
+			<StringTableFile contentKey="WSO3IX6FFJS3IZHHJ7DMASYXMXTK7X2R" size="2605" format="CSV" rowCount="90" file="dd5039index.csv"/>
+		</Result>
+		<Result ref="dd5049" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Amount Paid" ref="bi5050" varname="bi5050" column="c0"/>
+				<NumericVariable format="COMMA4." usage="quantitative" definedAggregation="sum" label="Number of Payments Made" ref="bi5051" varname="bi5051" column="c1"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Approved Funding" ref="bi5052" varname="bi5052" column="c2"/>
+				<StringVariable label="Project Name" ref="bi5046" varname="bi5046" column="c3"/>
+				<StringVariable label="Vendor Name" ref="bi5047" varname="bi5047" column="c4"/>
+				<StringVariable label="Project Strategy" ref="bi5048" varname="bi5048" column="c5"/>
+				<StringVariable label="Grant Cycle" ref="bi5366" varname="bi5366" column="c6"/>
+			</Variables>
+			<Columns>
+				<NumericAggregations colname="c0" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+				<NumericAggregations colname="c1" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+				<NumericAggregations colname="c2" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+				<StringColumn maxLength="3" colname="c3" encoding="text"/>
+				<StringColumn maxLength="3" colname="c4" encoding="text"/>
+				<StringColumn maxLength="3" colname="c5" encoding="text"/>
+				<StringColumn maxLength="2" colname="c6" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi5047" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<DataFile contentKey="RMRYWF6K7LDASWMTTRYYKVQ6GYLUJ4BH" size="4590" format="CSV" rowCount="113" grandTotal="false" dataLayout="partiallyAggregated" file="dd5049.csv" isIndexed="true" availableRowCount="113"/>
+			<StringTableFile contentKey="ZMHUJVRREJBQ45LAF4ZDLOTHRSGJA7ZK" size="8923" format="CSV" rowCount="201" file="dd5049index.csv"/>
+		</Result>
+		<Result ref="dd5058" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2025-11-14T16:08:03.394Z">
+			<Variables>
+				<StringVariable label="Project Strategy" ref="bi5057" varname="bi5057" column="c0"/>
+				<StringVariable label="Vendor Name" ref="bi5367" varname="bi5367" column="c1"/>
+				<StringVariable label="Grant Cycle" ref="bi5368" varname="bi5368" column="c2"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Amount Paid" ref="bi5059" varname="bi5059" column="c3"/>
+				<NumericVariable format="DOLLAR10." usage="quantitative" definedAggregation="sum" label="Total Approved Funding" ref="bi5060" varname="bi5060" column="c4"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+				<NumericAggregations colname="c4" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi5059" sortDirection="descending"/>
+				<DefinedSortItem variable="bi5057" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="TRPNXO4S2CF2HFNDY24MYB5TI2LQ2OLE" size="3080" format="CSV" rowCount="99" grandTotal="false" dataLayout="partiallyAggregated" file="dd5058.csv" isIndexed="true" availableRowCount="99"/>
+			<StringTableFile contentKey="WSO3IX6FFJS3IZHHJ7DMASYXMXTK7X2R" size="2605" format="CSV" rowCount="90" file="dd5058index.csv"/>
+		</Result>
+		<Result ref="dd5079" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="en_US" tableDateModified="2025-11-14T16:07:55.006Z">
+			<Variables>
+				<NumericVariable format="MMYY8" usage="rollup" label="EndDate" ref="pr1547" varname="ru0" column="c0"/>
+				<NumericVariable format="MMYY8" usage="rollup" label="StartDate" ref="pr1541" varname="ru1" column="c1"/>
+				<NumericVariable format="MMYY8" usage="categorical" label="Payment Month and Year" ref="bi5078" varname="bi5078" column="c2"/>
+				<NumericVariable format="DOLLAR15.2" usage="quantitative" definedAggregation="sum" label="Paid Amount" ref="bi5080" varname="bi5080" column="c3"/>
+				<NumericVariable format="COMMA12." usage="quantitative" definedAggregation="totalCount" label="Frequency" ref="bi5081" varname="bi5081" column="c4"/>
+			</Variables>
+			<Columns>
+				<NumericColumn colname="c0" encoding="text"/>
+				<NumericColumn colname="c1" encoding="text"/>
+				<NumericColumn dataType="date" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<NumericColumn dataType="double" colname="c4" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi5078" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="RU5KLWBSAJYEXLM6THMGT74QSJMY3BB5" size="42271" format="CSV" rowCount="935" grandTotal="false" dataLayout="rollup" file="dd5079.csv" isIndexed="false" availableRowCount="935"/>
+		</Result>
+	</Results>
+	<DataDefinitions>
+		<ParentDataDefinition childQueryRelationship="independent" dataSource="ds1618" name="dd1590">
+			<BusinessItems>
+				<RelationalDataItem name="bi1616" base="bi1617"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1618" type="relational" name="dd1591">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi1616"/>
+						</Axis>
+					</Axes>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" name="dd1592"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd2206">
+			<BusinessItems>
+				<RelationalDataItem name="bi4595" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd2207">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi4595"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi4595" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="list" maxRowsBehavior="truncate" name="dd2208"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd2230">
+			<BusinessItems>
+				<RelationalDataItem name="bi4593" base="bi4589"/>
+				<RelationalDataItem name="bi5346" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd2231">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi4593"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi4593" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="list" maxRowsBehavior="truncate" name="dd2232"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd2239">
+			<BusinessItems>
+				<RelationalDataItem name="bi3821" base="bi3192"/>
+				<RelationalDataItem name="bi5347" base="bi3186"/>
+				<RelationalDataItem name="bi5348" base="bi4589"/>
+				<RelationalDataItem name="bi5349" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd2240">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi3821"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi3821" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd2237"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd2279">
+			<BusinessItems>
+				<RelationalDataItem name="bi3826" base="bi3183"/>
+				<RelationalDataItem name="bi3828" base="bi3186"/>
+				<RelationalDataItem name="bi3829" base="bi3180"/>
+				<RelationalDataItem name="bi3830" base="bi3181"/>
+				<RelationalDataItem name="bi3831" base="bi3187"/>
+				<RelationalDataItem name="bi3832" base="bi3256"/>
+				<RelationalDataItem name="bi3833" base="bi3190"/>
+				<RelationalDataItem name="bi4592" base="bi4589"/>
+				<RelationalDataItem name="bi4594" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd2280">
+				<RelationalQuery omitTotalItems="bi3826 bi3828 bi3829 bi3830 bi3831 bi3832 bi3833" detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi3826"/>
+							<BusinessItem ref="bi3828"/>
+							<BusinessItem ref="bi3829"/>
+							<BusinessItem ref="bi3830"/>
+							<BusinessItem ref="bi3831"/>
+							<BusinessItem ref="bi3832"/>
+							<BusinessItem ref="bi3833"/>
+							<BusinessItem ref="bi4592"/>
+							<BusinessItem ref="bi4594"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi4592" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="listTable" maxRowsBehavior="truncate" name="dd2276"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd2246">
+			<BusinessItems>
+				<RelationalDataItem name="bi3822" base="bi3187"/>
+				<RelationalDataItem name="bi5350" base="bi3186"/>
+				<RelationalDataItem name="bi5351" base="bi4589"/>
+				<RelationalDataItem name="bi5352" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd2247">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi3822"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi3822" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd2244"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd2253">
+			<BusinessItems>
+				<RelationalDataItem name="bi3823" base="bi3181"/>
+				<RelationalDataItem name="bi5353" base="bi3186"/>
+				<RelationalDataItem name="bi5354" base="bi4589"/>
+				<RelationalDataItem name="bi5355" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd2254">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi3823"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi3823" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd2251"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd3297">
+			<BusinessItems>
+				<RelationalDataItem name="bi3819" base="bi3186"/>
+				<RelationalDataItem name="bi5356" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd3298">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi3819"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi3819" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="list" maxRowsBehavior="truncate" name="dd3299"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd3574">
+			<BusinessItems>
+				<RelationalDataItem name="bi3824" base="bi3180"/>
+				<RelationalDataItem name="bi5357" base="bi3186"/>
+				<RelationalDataItem name="bi5358" base="bi4589"/>
+				<RelationalDataItem name="bi5359" base="bi4453"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd3575">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi3824"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi3824" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd3572"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5034">
+			<BusinessItems>
+				<RelationalDataItem name="bi5033" base="bi3181"/>
+				<RelationalDataItem name="bi5360" base="bi4589"/>
+				<RelationalDataItem name="bi5361" base="bi4453"/>
+				<RelationalDataItem name="bi5362" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd5035">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi5033"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi5033" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd5032"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters/>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5041">
+			<BusinessItems>
+				<RelationalDataItem name="bi5040" base="bi3187"/>
+				<RelationalDataItem name="bi5363" base="bi4589"/>
+				<RelationalDataItem name="bi5364" base="bi4453"/>
+				<RelationalDataItem name="bi5365" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd5042">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi5040"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi5040" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd5039"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters/>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5053">
+			<BusinessItems>
+				<RelationalDataItem name="bi5050" base="bi3181"/>
+				<RelationalDataItem name="bi5051" base="bi3180"/>
+				<RelationalDataItem name="bi5052" base="bi3187"/>
+				<RelationalDataItem name="bi5046" base="bi3183"/>
+				<RelationalDataItem name="bi5047" base="bi4589"/>
+				<RelationalDataItem name="bi5048" base="bi4453"/>
+				<RelationalDataItem name="bi5366" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd5054">
+				<RelationalQuery omitTotalItems="bi5050 bi5051 bi5052 bi5046" detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5050"/>
+							<BusinessItem ref="bi5051"/>
+							<BusinessItem ref="bi5052"/>
+							<BusinessItem ref="bi5046"/>
+							<BusinessItem ref="bi5047"/>
+							<BusinessItem ref="bi5048"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi5047" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="listTable" maxRowsBehavior="truncate" name="dd5049"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters/>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5061">
+			<BusinessItems>
+				<RelationalDataItem name="bi5059" base="bi3181"/>
+				<RelationalDataItem name="bi5060" base="bi3187"/>
+				<RelationalDataItem name="bi5057" base="bi4453"/>
+				<RelationalDataItem name="bi5367" base="bi4589"/>
+				<RelationalDataItem name="bi5368" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="multidimensional" name="dd5062">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5057"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi5059"/>
+							<BusinessItem ref="bi5060"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi5059" sortDirection="descending"/>
+						<SortItem ref="bi5057" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd5058"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5067">
+			<BusinessItems>
+				<RelationalDataItem name="bi5066" base="bi4589"/>
+				<RelationalDataItem name="bi5369" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd5068">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5066"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi5066" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="list" maxRowsBehavior="truncate" name="dd5069"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5073">
+			<BusinessItems>
+				<RelationalDataItem name="bi5072" base="bi4453"/>
+				<RelationalDataItem name="bi5370" base="bi4589"/>
+				<RelationalDataItem name="bi5371" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd5074">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5072"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi5072" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="list" maxRowsBehavior="truncate" name="dd5075"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds1108" name="dd5083">
+			<BusinessItems>
+				<RelationalDataItem name="bi5078" base="bi3274"/>
+				<RelationalDataItem name="bi5080" base="bi1114"/>
+				<RelationalDataItem name="bi5081" base="bi1119"/>
+				<RelationalFilterItem label="Advanced Filter 1" name="bi5082">
+					<EditorProperties>
+						<Property key="complexity">ADVANCED</Property>
+						<Property key="USER_EDIT_REPRESENTATION"> &apos;Payment Month and Year&apos;n &gt;= StartDate AND &apos;Payment Month and Year&apos;n &lt;= EndDate</Property>
+					</EditorProperties>
+					<Expression>and(ge(${bi5078,binned},#{pr1541}),le(${bi5078,binned},#{pr1547}))</Expression>
+				</RelationalFilterItem>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1108" type="multidimensional" name="dd5084">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5078"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi5080"/>
+							<BusinessItem ref="bi5081"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi5078" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd5079"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi5082"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds3173" name="dd5096">
+			<BusinessItems>
+				<RelationalDataItem name="bi5095" base="bi5028"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds3173" type="relational" name="dd5097">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5095"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi5095" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="dropdown" maxRowsBehavior="truncate" name="dd5098"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds1108" name="dd5115">
+			<BusinessItems>
+				<RelationalDataItem name="bi5178" base="bi5176"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1108" type="relational" name="dd5116">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5178"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi5178" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="dropdown" maxRowsBehavior="truncate" name="dd5117"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds1108" name="dd5121">
+			<BusinessItems>
+				<RelationalDataItem name="bi5179" base="bi5177"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1108" type="relational" name="dd5122">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi5179"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi5179" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="dropdown" maxRowsBehavior="truncate" name="dd5123"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+	</DataDefinitions>
+	<DataSources>
+		<DataSource label="COMMUNITY_GRANTS_PAYMENTS" type="relational" name="ds1108">
+			<CasResource server="cas-shared-default" library="PREPDATA" table="COMMUNITY_GRANTS_PAYMENTS" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi1109" xref="app_id"/>
+				<DataItem name="bi1110" xref="county"/>
+				<DataItem name="bi1111" xref="FIPS"/>
+				<DataItem name="bi1112" xref="Fund"/>
+				<DataItem name="bi1113" xref="import_date"/>
+				<DataItem name="bi1114" label="Paid Amount" xref="amount" format="DOLLAR15.2"/>
+				<DataItem name="bi1115" xref="payment_date"/>
+				<DataItem name="bi1116" xref="Program"/>
+				<DataItem name="bi1117" xref="vendor_id"/>
+				<DataItem name="bi1118" xref="vendor_name"/>
+				<PredefinedDataItem calculation="totalCount" name="bi1119" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi1120" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<AggregateCalculatedItem dataType="double" name="bi1307" label="Total Paid" format="COMMA12.2">
+					<Expression>aggregate(sum,group,${bi1114,raw})</Expression>
+					<EditorProperties>
+						<Property key="USER_EDIT_REPRESENTATION">Sum(ByGroup,&apos;Monetary Amount&apos;n)</Property>
+					</EditorProperties>
+				</AggregateCalculatedItem>
+				<DataItem name="bi3171" xref="contract_id"/>
+				<DataItem name="bi3255" label="County" xref="FIPS" usage="categorical">
+					<GeoInfo geoType="column" coordinateSpace="WGS84" regionMapProvider="USCounties">
+						<Lookup property="polygonId" ref="bi1111"/>
+					</GeoInfo>
+					<GeoInfo geoType="mapProvider" coordinateSpace="WGS84" regionMapProvider="USCounties">
+						<Lookup property="latitude" ref="bi1111"/>
+						<Lookup property="longitude" ref="bi1111"/>
+					</GeoInfo>
+				</DataItem>
+				<DataItem name="bi3274" label="Payment Month and Year" xref="payment_date" format="MMYY8"/>
+				<DataItem name="bi3318" label="Contract ID" xref="contract_id" usage="categorical"/>
+				<DataItem name="bi5176" label="Start Payment Date" xref="payment_date" format="MMYY8"/>
+				<DataItem name="bi5177" label="End Payment Date" xref="payment_date" format="MMYY8"/>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource type="relational" hidden="true" name="ds1618">
+			<CalculationResource server="cas-shared-default"/>
+			<BusinessItemFolder>
+				<CalculatedItem dataType="double" visibility="hidden" name="bi1617" usage="quantitative" format="DATE9" hidden="true">
+					<Expression>.</Expression>
+					<EditorProperties>
+						<Property key="USER_EDIT_REPRESENTATION">.</Property>
+					</EditorProperties>
+				</CalculatedItem>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource label="GRANT_DETAIL_PAYMENT_MASTER" type="relational" name="ds3173">
+			<CasResource server="cas-shared-default" library="PREPDATA" table="GRANT_DETAIL_PAYMENT_MASTER" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi3176" label="Project Count" xref="contract_id" aggregation="count"/>
+				<DataItem name="bi3178" xref="FIPS" usage="categorical">
+					<GeoInfo geoType="column" coordinateSpace="WGS84" regionMapProvider="USCounties">
+						<Lookup property="polygonId" ref="bi3178"/>
+					</GeoInfo>
+					<GeoInfo geoType="mapProvider" coordinateSpace="WGS84" regionMapProvider="USCounties">
+						<Lookup property="latitude" ref="bi3178"/>
+						<Lookup property="longitude" ref="bi3178"/>
+					</GeoInfo>
+				</DataItem>
+				<DataItem name="bi3180" label="Number of Payments Made" xref="NUMBER_TRANSACTIONS" format="COMMA4."/>
+				<DataItem name="bi3181" label="Total Amount Paid" xref="AMOUNT_TOTAL" format="DOLLAR10."/>
+				<DataItem name="bi3183" xref="project_name"/>
+				<DataItem name="bi3184" xref="project_strategy" hidden="true"/>
+				<DataItem name="bi3186" xref="state_grand_division"/>
+				<DataItem name="bi3187" label="Total Approved Funding" xref="grant_funding" format="DOLLAR10."/>
+				<DataItem name="bi3188" xref="vendor_id" aggregation="average"/>
+				<DataItem name="bi3189" label="Vendor Name - Original" xref="VENDOR_NAME_PROP"/>
+				<DataItem name="bi3190" xref="Years"/>
+				<DataItem name="bi3191" xref="Zip"/>
+				<PredefinedDataItem calculation="totalCount" name="bi3192" label="Project Count" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi3193" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<DataItem name="bi3254" xref="county"/>
+				<CalculatedItem dataType="double" name="bi3256" label="Percent Spent" usage="quantitative" format="PERCENT12.1" aggregation="sum">
+					<Expression>div(${bi3181,raw},${bi3187,raw})</Expression>
+					<EditorProperties>
+						<Property key="USER_EDIT_REPRESENTATION">(&apos;Total Amount Paid&apos;n) / (&apos;Total Requested Funding&apos;n)</Property>
+					</EditorProperties>
+				</CalculatedItem>
+				<GroupedItem grouping="gr3271" dataType="string" label="Project Strategy - Original" name="bi3272">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi3184" variable="var3270"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<DataItem name="bi3316" label="Contract ID" xref="contract_id" usage="categorical"/>
+				<DataItem name="bi3887" label="Zip" xref="Zip" usage="categorical">
+					<GeoInfo geoType="external" coordinateSpace="WGS84">
+						<Lookup property="longitude" externalSource="us.zipcodes"/>
+						<Lookup property="latitude" externalSource="us.zipcodes"/>
+						<Lookup property="polygonId" externalSource="us.zipcodes"/>
+						<Lookup property="mapId" externalSource="us.zipcodes"/>
+					</GeoInfo>
+				</DataItem>
+				<GroupedItem grouping="gr4452" dataType="string" label="Project Strategy" name="bi4453">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi3184" variable="var3270"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<GroupedItem grouping="gr4588" dataType="string" label="Vendor Name" name="bi4589">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi3189" variable="var4587"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<DataItem name="bi5028" xref="cycle"/>
+			</BusinessItemFolder>
+		</DataSource>
+	</DataSources>
+	<VisualElements>
+		<VisualContainer containerType="precision" name="ve2283" label="Precision container 6 (1) (1) (1)" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualPromptContainer buttonText="Project Strategy" containerType="prompt" name="ve2211" label="Prompt container 1"/>
+		<Prompt resultDefinitions="dd2208" name="ve2209" data="dd2206" label="List - Project Strategy 1" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi4595">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+			</EditorProperties>
+			<CheckBoxList searchable="true" selectAllEnabled="true" valueVariable="bi4595"/>
+		</Prompt>
+		<VisualPromptContainer buttonText="Organization Name" containerType="prompt" name="ve2235" label="Prompt container 1 (1) (1) (1)"/>
+		<Prompt resultDefinitions="dd2232" name="ve2233" data="dd2230" label="List - Vendor Name 1" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi4593">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+				<Property key="addedInteractionQueryDataItems">bi5346</Property>
+			</EditorProperties>
+			<CheckBoxList searchable="true" selectAllEnabled="true" valueVariable="bi4593"/>
+		</Prompt>
+		<Graph graphType="keyValue" supplementalVisuals="ve2241" resultDefinitions="dd2237" name="ve2242" data="dd2239" label="Key value - Project Count 1" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="autoFrequencyQueryDataItemName">bi3821</Property>
+				<Property key="addedInteractionQueryDataItems">bi5347,bi5348,bi5349</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd2237.bi3821</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2237.bi3821</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" assignedType="character" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYLABEL CATEGORYVALUE RESPONSELABEL RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="top" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <ResponseValueFormatOpts extractScale="false"/>
+                <KeyAttrs color="15611172"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2237" name="ve2241" data="dd2239" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3821"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd2276" name="ve2281" data="dd2279" label="List table - Vendor Name 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi3826 bi3828 bi4592 bi4594">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<Columns>
+				<Column variable="bi4592" isVisible="true"/>
+				<Column class="tableColumnbi3826" variable="bi3826" isVisible="true"/>
+				<Column variable="bi4594" isVisible="true"/>
+				<Column variable="bi3828" isVisible="true"/>
+				<Column class="tableColumnbi3829" variable="bi3829" isVisible="true" compactFormat="false"/>
+				<Column variable="bi3830" isVisible="true" compactFormat="false"/>
+				<Column variable="bi3831" isVisible="true" compactFormat="false"/>
+				<Column variable="bi3832" isVisible="true" compactFormat="false"/>
+				<Column variable="bi3833" isVisible="true" compactFormat="false"/>
+			</Columns>
+		</Table>
+		<Graph graphType="keyValue" supplementalVisuals="ve2248" resultDefinitions="dd2244" name="ve2249" data="dd2246" label="Key value - Total Approved Funding 1" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi5350,bi5351,bi5352</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd2244.bi3822</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2244.bi3822</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" assignedType="character" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" compactLabelFormats="true" display="CATEGORYLABEL CATEGORYVALUE RESPONSELABEL RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="top" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <CompactLabelFormatOpts precisionType="number" precision="4"/>
+                <KeyAttrs color="15611172"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2244" name="ve2248" data="dd2246" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3822"/>
+			</Columns>
+		</Table>
+		<Graph graphType="keyValue" supplementalVisuals="ve2255" resultDefinitions="dd2251" name="ve2256" data="dd2253" label="Key value - Total Amount Paid 1" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="KEY_VALUE_SORT_ROLE">CATEGORY</Property>
+				<Property key="KEY_VALUE_SORT_DIRECTION">descending</Property>
+				<Property key="addedInteractionQueryDataItems">bi5353,bi5354,bi5355</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd2251.bi3823</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2251.bi3823</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" assignedType="character" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" compactLabelFormats="true" display="CATEGORYLABEL CATEGORYVALUE RESPONSELABEL RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="top" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <CompactLabelFormatOpts precisionType="number" precision="4"/>
+                <KeyAttrs color="15611172"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2251" name="ve2255" data="dd2253" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3823"/>
+			</Columns>
+		</Table>
+		<VisualPromptContainer buttonText="Grand Division" containerType="prompt" name="ve3302" label="Prompt container 1 (1) (1) (1) (1)"/>
+		<Prompt resultDefinitions="dd3299" name="ve3300" data="dd3297" label="List - State Grand Division 1" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi3819">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+				<Property key="addedInteractionQueryDataItems">bi5356</Property>
+			</EditorProperties>
+			<CheckBoxList searchable="true" selectAllEnabled="true" valueVariable="bi3819"/>
+		</Prompt>
+		<Graph graphType="keyValue" supplementalVisuals="ve3576" resultDefinitions="dd3572" name="ve3577" data="dd3574" label="Key value - Number of Payments Made 1" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="KEY_VALUE_SORT_ROLE">CATEGORY</Property>
+				<Property key="KEY_VALUE_SORT_DIRECTION">descending</Property>
+				<Property key="addedInteractionQueryDataItems">bi5357,bi5358,bi5359</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd3572.bi3824</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd3572.bi3824</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" assignedType="character" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" rows="0" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" compactLabelFormats="true" display="CATEGORYLABEL CATEGORYVALUE RESPONSELABEL RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="top" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <CompactLabelFormatOpts scaleType="value" precisionType="auto" precision="4"/>
+                <ResponseValueFormatOpts extractScale="false"/>
+                <KeyAttrs color="15611172"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd3572" name="ve3576" data="dd3574" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3824"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="precision" name="ve5101" label="Precision container 1 (1) (2) (1)" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Graph graphType="keyValue" supplementalVisuals="ve5036" resultDefinitions="dd5032" name="ve5037" data="dd5034" label="Key value - Total Amount Paid 2" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi5360,bi5361,bi5362</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd5032.bi5033</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd5032.bi5033</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" compactLabelFormats="true" hAlign="center" justify="center" key="responsevalue" vAlign="center" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <CompactLabelFormatOpts precisionType="number" precision="4"/>
+                <KeyAttrs color="15611172"/>
+                <ResponseLabelAttrs color="1783389"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd5032" name="ve5036" data="dd5034" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi5033"/>
+			</Columns>
+		</Table>
+		<Graph graphType="keyValue" supplementalVisuals="ve5043" resultDefinitions="dd5039" name="ve5044" data="dd5041" label="Key value - Total Approved Funding 2" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi5363,bi5364,bi5365</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd5039.bi5040</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd5039.bi5040</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" compactLabelFormats="true" hAlign="center" justify="center" key="responsevalue" vAlign="center" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <CompactLabelFormatOpts precisionType="number" precision="4"/>
+                <KeyAttrs color="15611172"/>
+                <ResponseLabelAttrs color="1783389"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd5039" name="ve5043" data="dd5041" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi5040"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd5049" name="ve5055" data="dd5053" label="List table - Vendor Name 2" applyDynamicBrushes="yes" sourceInteractionVariables="bi5046 bi5047 bi5048">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi5366</Property>
+			</EditorProperties>
+			<Columns>
+				<Column class="tableColumnbi4591" variable="bi5047" isVisible="true"/>
+				<Column variable="bi5048" isVisible="true"/>
+				<Column class="tableColumnbi3811" variable="bi5050" isVisible="true" compactFormat="false"/>
+				<Column class="tableColumnbi3812" variable="bi5051" isVisible="true" compactFormat="false"/>
+				<Column class="tableColumnbi3813" variable="bi5052" isVisible="true" compactFormat="false"/>
+				<Column variable="bi5046" isVisible="false"/>
+			</Columns>
+		</Table>
+		<Graph graphType="bar" supplementalVisuals="ve5063" resultDefinitions="dd5058" name="ve5064" data="dd5061" label="Bar - Project Strategy 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi5057">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="measureAxisLayout">sharedAxis</Property>
+				<Property key="addedInteractionQueryDataItems">bi5367,bi5368</Property>
+			</EditorProperties>
+			<Title auto="false"><P></P></Title>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd5058.bi5057</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd5058.bi5059</Value>
+                    <Value>dd5058.bi5060</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd5058.bi5059</Value>
+                    <Value>dd5058.bi5060</Value>
+                    <Value>dd5058.bi5057</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_25" data="dd5058"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_25" cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D>
+            <BarChartParm name="BarChart" tipListPolicy="replace" _stmt="barchart" compactLabelFormats="true" groupDisplay="cluster" orient="horizontal" barLabel="true" stat="none" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP"/>
+            <XAxisOpts name="categoryAxis">
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+            </XAxisOpts>
+            <YAxisOpts reverse="true">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="auto"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="true">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd5058" name="ve5063" data="dd5061" applyDynamicBrushes="yes" sourceInteractionVariables="bi5057">
+			<Columns>
+				<Column variable="bi5057"/>
+				<Column variable="bi5059"/>
+				<Column variable="bi5060"/>
+			</Columns>
+		</Table>
+		<Prompt required="false" resultDefinitions="dd5069" name="ve5070" data="dd5067" label="List - Vendor Name 2" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi5066">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+				<Property key="addedInteractionQueryDataItems">bi5369</Property>
+			</EditorProperties>
+			<CheckBoxList searchable="true" selectAllEnabled="true" valueVariable="bi5066"/>
+		</Prompt>
+		<Prompt resultDefinitions="dd5075" name="ve5076" data="dd5073" label="List - Project Strategy 2" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi5072">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+				<Property key="addedInteractionQueryDataItems">bi5370,bi5371</Property>
+			</EditorProperties>
+			<CheckBoxList searchable="true" selectAllEnabled="true" valueVariable="bi5072"/>
+		</Prompt>
+		<Graph graphType="dualAxisBarLine" supplementalVisuals="ve5085" resultDefinitions="dd5079" name="ve5086" data="dd5083" label="Amount Paid by Month (2) (2) (1)" applyDynamicBrushes="yes" sourceInteractionVariables="bi5078">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="autoFrequencyQueryDataItemName">bi5081</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="time" type="character">
+                <DefaultValues>
+                    <Value>dd5079.bi5078</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="BAR_MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd5079.bi5080</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE2" description="LINE_MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="false">
+                <DefaultValues>
+                    <Value>dd5079.bi5081</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd5079.bi5078</Value>
+                    <Value>dd5079.bi5080</Value>
+                    <Value>dd5079.bi5081</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D cycleAttrs="true" alignVerticalAxisTicks="true">
+            <BarChartParm name="BarChart" tipListPolicy="replace" _stmt="barchart" compactLabelFormats="true" stat="none" segmentLabel="true" tip="TIP" category="CATEGORY" responseVars="RESPONSE">
+                <OutlineAttrs color="Outlines:line_color"/>
+                <SegmentLabelAttrs weight="bold" color="16777215"/>
+            </BarChartParm>
+            <LineChart name="LineChart" tipListPolicy="replace" _stmt="linechart" compactLabelFormats="true" yAxis="y2" contributeOffsets="XMAX XMIN YMAX" display="NOMARKERS NOFILL" vertexLabel="true" stat="none" fadeType="auto" tip="TIP" category="CATEGORY" responseVars="RESPONSE2">
+                <VertexLabelAttrs weight="bold"/>
+            </LineChart>
+            <XAxisOpts name="categoryAxis" display="LINE TICKS TICKVALUES" offsetMin="0" offsetMax="0">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="auto"/>
+                <LineAttrs color="1783389"/>
+                <TickValueAttrs color="1526396"/>
+            </XAxisOpts>
+            <YAxisOpts>
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs color="1783389"/>
+                <TickValueAttrs color="1526396"/>
+            </YAxisOpts>
+            <Y2AxisOpts>
+                <LinearOpts viewMin="0">
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs color="15611172"/>
+                <TickValueAttrs color="1526396"/>
+            </Y2AxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="center" vAlign="bottom" legendTitlePosition="top" position="bottom" allowCollapsed="true">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+                <Value>LineChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd5079" name="ve5085" data="dd5083" applyDynamicBrushes="yes" sourceInteractionVariables="bi5078">
+			<Columns>
+				<Column variable="bi5078"/>
+				<Column variable="bi5080"/>
+				<Column variable="bi5081"/>
+			</Columns>
+		</Table>
+		<Prompt resultDefinitions="dd5098" name="ve5099" data="dd5096" label="Drop-down list - Grant Cycle 1" selectionDisabled="true" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi5095">
+			<EditorProperties>
+				<Property key="autoChartCategory">CONTROL</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<ComboBox valueVariable="bi5095"/>
+		</Prompt>
+		<Prompt resultDefinitions="dd5117" name="ve5118" data="dd5115" label="Drop-down list - Start Payment Date 1" selectionDisabled="true" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi5178">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+			</EditorProperties>
+			<ComboBox valueVariable="bi5178"/>
+		</Prompt>
+		<Prompt resultDefinitions="dd5123" name="ve5124" data="dd5121" label="Drop-down list - End Payment Date 1" selectionDisabled="true" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi5179">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+			</EditorProperties>
+			<ComboBox valueVariable="bi5179"/>
+		</Prompt>
+		<Image scaleType="scale" file="ve5220.png" name="ve5220" label="Image 1 (2) (2) 2" selectionDisabled="true"/>
+		<Image scaleType="scale" file="ve5343.png" name="ve5343" label="Image 1" selectionDisabled="true"/>
+	</VisualElements>
+	<PromptDefinitions>
+		<PromptDefinition label="Agency v Strategy" isParameter="true" dataType="string" multiValued="false" name="pr295"/>
+		<PromptDefinition label="Agency v Strategy 2" isParameter="true" dataType="string" multiValued="false" name="pr786"/>
+		<PromptDefinition label="Agency or Project Strategy 2 Parameter" isParameter="true" dataType="string" multiValued="true" name="pr1474"/>
+		<PromptDefinition label="EndDate" isParameter="true" format="DATE9" dataType="date" multiValued="false" name="pr1547">
+			<DefaultValue>
+				<Date value="23890.0" dataType="date" behavior="fixed"/>
+			</DefaultValue>
+			<CurrentValueSource visualElement="ve5124" variable="bi5179" resultDefinition="dd5123"/>
+		</PromptDefinition>
+		<PromptDefinition data="dd1590" label="StartDate" isParameter="true" format="DATE9" dataType="date" multiValued="false" name="pr1541">
+			<DefaultValue>
+				<Date value="." dataType="date" behavior="reference" valueRef="bi1616"/>
+			</DefaultValue>
+			<CurrentValueSource visualElement="ve5118" variable="bi5178" resultDefinition="dd5117"/>
+		</PromptDefinition>
+		<PromptDefinition label="Parameter 1" isParameter="true" format="COMMA12.2" dataType="double" multiValued="false" name="pr1600"/>
+		<PromptDefinition label="Organization Name Parameter" isParameter="true" dataType="string" multiValued="false" name="pr1768"/>
+	</PromptDefinitions>
+	<View>
+		<Header>
+			<MediaContainer target="mt2">
+				<ResponsiveLayout orientation="horizontal" overflow="fit">
+					<Weights mediaTarget="mt5" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+					<Weights mediaTarget="mt4" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+					<Weights mediaTarget="mt3" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+				</ResponsiveLayout>
+			</MediaContainer>
+		</Header>
+		<Section name="vi5103" showSelectionControl="false" label="Grant &amp; Payment Exploration">
+			<Header>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve5101" name="vi5102">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="fit">
+							<Weights mediaTarget="mt5" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+							<Weights mediaTarget="mt4" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+							<Weights mediaTarget="mt3" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+						</ResponsiveLayout>
+						<Visual ref="ve5037" name="vi5038">
+							<ResponsiveConstraint zIndex="1">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="17.88%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="16.77%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="0%"/>
+								<HorizontalConstraint anchor="vi5102" offset="31.21%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5044" name="vi5045">
+							<ResponsiveConstraint zIndex="6">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="17.05%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="0%"/>
+								<HorizontalConstraint anchor="vi5102" offset="60%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5055" name="vi5056">
+							<ResponsiveConstraint zIndex="2">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="41.47%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="82.07%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="16.92%"/>
+								<HorizontalConstraint anchor="vi5102" offset="58.53%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5064" name="vi5065">
+							<ResponsiveConstraint zIndex="3">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="38.53%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="45.27%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="14.86%"/>
+								<HorizontalConstraint anchor="vi5102" offset="20%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5070" name="vi5071">
+							<ResponsiveConstraint zIndex="4">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="47.35%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="16.76%"/>
+								<HorizontalConstraint anchor="vi5102" offset="0%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5076" name="vi5077">
+							<ResponsiveConstraint zIndex="5">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="35.78%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="63.95%"/>
+								<HorizontalConstraint anchor="vi5102" offset="0%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5086" name="vi5087">
+							<ResponsiveConstraint zIndex="7">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="38.47%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="35.73%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="57.93%"/>
+								<HorizontalConstraint anchor="vi5102" offset="20%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5124" name="vi5125">
+							<ResponsiveConstraint zIndex="10">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="12.8%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="7.71%" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="90%"/>
+								<HorizontalConstraint anchor="vi5102" offset="47.12%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5118" name="vi5119">
+							<ResponsiveConstraint zIndex="9">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="12.89%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="7.71%" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="90%"/>
+								<HorizontalConstraint anchor="vi5102" offset="18.32%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5099" name="vi5100">
+							<ResponsiveConstraint zIndex="8">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="16.56%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="0%"/>
+								<HorizontalConstraint anchor="vi5102" offset="83.37%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5343" name="vi5342">
+							<ResponsiveConstraint zIndex="11">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="15%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi5102" offset="0%"/>
+								<HorizontalConstraint anchor="vi5102" offset="0%"/>
+							</ResponsiveConstraint>
+						</Visual>
+					</Container>
+				</MediaContainer>
+			</Body>
+		</Section>
+		<Section name="vi2285" showSelectionControl="false" label="Community Grant Details">
+			<Header>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve2283" name="vi2284">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="fit">
+							<Weights mediaTarget="mt5" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+							<Weights mediaTarget="mt4" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+							<Weights mediaTarget="mt3" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+						</ResponsiveLayout>
+						<Container ref="ve2211" name="vi2212">
+							<ResponsiveConstraint zIndex="1">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="15%" flexibility="fixed"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="0%"/>
+								<HorizontalConstraint anchor="vi2284" offset="0%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve2209" name="vi2210">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Container ref="ve2235" name="vi2236">
+							<ResponsiveConstraint zIndex="3">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="fixed"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="0%"/>
+								<HorizontalConstraint anchor="vi2284" offset="15%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve2233" name="vi2234">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Container ref="ve3302" name="vi3303">
+							<ResponsiveConstraint zIndex="9">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="15%" flexibility="fixed"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="0%"/>
+								<HorizontalConstraint anchor="vi2284" offset="35%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve3300" name="vi3301">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Visual ref="ve2242" name="vi2243">
+							<ResponsiveConstraint zIndex="2">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="17.45%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="10%"/>
+								<HorizontalConstraint anchor="vi2284" offset="29.97%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve2249" name="vi2250">
+							<ResponsiveConstraint zIndex="4">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="17.63%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="10%"/>
+								<HorizontalConstraint anchor="vi2284" offset="62.29%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve2256" name="vi2257">
+							<ResponsiveConstraint zIndex="5">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="15.07%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="10%"/>
+								<HorizontalConstraint anchor="vi2284" offset="47.32%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve3577" name="vi3578">
+							<ResponsiveConstraint zIndex="8">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="18.33%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="10%"/>
+								<HorizontalConstraint anchor="vi2284" offset="79.88%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve2281" name="vi2282">
+							<ResponsiveConstraint zIndex="6">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="98.85%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="70.68%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="29.29%"/>
+								<HorizontalConstraint anchor="vi2284" offset="1.15%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve5220" name="vi5221">
+							<ResponsiveConstraint zIndex="10">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="30%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="14.99%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2284" offset="15.05%"/>
+								<HorizontalConstraint anchor="vi2284" offset="1.15%"/>
+							</ResponsiveConstraint>
+						</Visual>
+					</Container>
+				</MediaContainer>
+			</Body>
+		</Section>
+	</View>
+	<Interactions>
+		<Interaction name="ia3306" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3300" variable="bi3819"/>
+			<InteractionElementReference purpose="target" ref="ve2242" variable="bi5347"/>
+		</Interaction>
+		<Interaction name="ia3307" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3300" variable="bi3819"/>
+			<InteractionElementReference purpose="target" ref="ve2281" variable="bi3828"/>
+		</Interaction>
+		<Interaction name="ia3308" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3300" variable="bi3819"/>
+			<InteractionElementReference purpose="target" ref="ve2249" variable="bi5350"/>
+		</Interaction>
+		<Interaction name="ia3309" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3300" variable="bi3819"/>
+			<InteractionElementReference purpose="target" ref="ve2256" variable="bi5353"/>
+		</Interaction>
+		<Interaction name="ia3581" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3300" variable="bi3819"/>
+			<InteractionElementReference purpose="target" ref="ve3577" variable="bi5357"/>
+		</Interaction>
+		<Interaction name="ia2307" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2233" variable="bi4593"/>
+			<InteractionElementReference purpose="target" ref="ve2242" variable="bi5348"/>
+		</Interaction>
+		<Interaction name="ia2311" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2233" variable="bi4593"/>
+			<InteractionElementReference purpose="target" ref="ve2281" variable="bi4592"/>
+		</Interaction>
+		<Interaction name="ia2308" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2233" variable="bi4593"/>
+			<InteractionElementReference purpose="target" ref="ve2249" variable="bi5351"/>
+		</Interaction>
+		<Interaction name="ia2309" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2233" variable="bi4593"/>
+			<InteractionElementReference purpose="target" ref="ve2256" variable="bi5354"/>
+		</Interaction>
+		<Interaction name="ia3580" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2233" variable="bi4593"/>
+			<InteractionElementReference purpose="target" ref="ve3577" variable="bi5358"/>
+		</Interaction>
+		<Interaction name="ia2288" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve2233" variable="bi5346"/>
+		</Interaction>
+		<Interaction name="ia2289" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve2242" variable="bi5349"/>
+		</Interaction>
+		<Interaction name="ia2293" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve2281" variable="bi4594"/>
+		</Interaction>
+		<Interaction name="ia2290" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve2249" variable="bi5352"/>
+		</Interaction>
+		<Interaction name="ia2291" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve2256" variable="bi5355"/>
+		</Interaction>
+		<Interaction name="ia3304" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve3300" variable="bi5356"/>
+		</Interaction>
+		<Interaction name="ia3579" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2209" variable="bi4595"/>
+			<InteractionElementReference purpose="target" ref="ve3577" variable="bi5359"/>
+		</Interaction>
+		<Interaction name="ia5104" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5070" variable="bi5066"/>
+			<InteractionElementReference purpose="target" ref="ve5037" variable="bi5360"/>
+		</Interaction>
+		<Interaction name="ia5105" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5076" variable="bi5072"/>
+			<InteractionElementReference purpose="target" ref="ve5037" variable="bi5361"/>
+		</Interaction>
+		<Interaction name="ia5106" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5070" variable="bi5066"/>
+			<InteractionElementReference purpose="target" ref="ve5044" variable="bi5363"/>
+		</Interaction>
+		<Interaction name="ia5107" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5076" variable="bi5072"/>
+			<InteractionElementReference purpose="target" ref="ve5044" variable="bi5364"/>
+		</Interaction>
+		<Interaction name="ia5108" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5070" variable="bi5066"/>
+			<InteractionElementReference purpose="target" ref="ve5055" variable="bi5047"/>
+		</Interaction>
+		<Interaction name="ia5109" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5076" variable="bi5072"/>
+			<InteractionElementReference purpose="target" ref="ve5055" variable="bi5048"/>
+		</Interaction>
+		<Interaction name="ia5110" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5070" variable="bi5066"/>
+			<InteractionElementReference purpose="target" ref="ve5064" variable="bi5367"/>
+		</Interaction>
+		<Interaction name="ia5111" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5076" variable="bi5072"/>
+			<InteractionElementReference purpose="target" ref="ve5064" variable="bi5057"/>
+		</Interaction>
+		<Interaction name="ia5112" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5070" variable="bi5066"/>
+			<InteractionElementReference purpose="target" ref="ve5076" variable="bi5370"/>
+		</Interaction>
+		<Interaction name="ia5126" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5099" variable="bi5095"/>
+			<InteractionElementReference purpose="target" ref="ve5037" variable="bi5362"/>
+		</Interaction>
+		<Interaction name="ia5127" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5099" variable="bi5095"/>
+			<InteractionElementReference purpose="target" ref="ve5044" variable="bi5365"/>
+		</Interaction>
+		<Interaction name="ia5128" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5099" variable="bi5095"/>
+			<InteractionElementReference purpose="target" ref="ve5055" variable="bi5366"/>
+		</Interaction>
+		<Interaction name="ia5129" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5099" variable="bi5095"/>
+			<InteractionElementReference purpose="target" ref="ve5064" variable="bi5368"/>
+		</Interaction>
+		<Interaction name="ia5130" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5099" variable="bi5095"/>
+			<InteractionElementReference purpose="target" ref="ve5070" variable="bi5369"/>
+		</Interaction>
+		<Interaction name="ia5131" type="filter" derived="true">
+			<InteractionElementReference purpose="source" ref="ve5099" variable="bi5095"/>
+			<InteractionElementReference purpose="target" ref="ve5076" variable="bi5371"/>
+		</Interaction>
+		<Interaction name="ia5136" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve5099"/>
+			<InteractionElementReference purpose="target" ref="ve5086"/>
+		</Interaction>
+		<Interaction name="ia5344" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" ref="ve5124"/>
+			<InteractionElementReference purpose="target" variable="pr1547"/>
+		</Interaction>
+		<Interaction name="ia5345" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" ref="ve5118"/>
+			<InteractionElementReference purpose="target" variable="pr1541"/>
+		</Interaction>
+		<Interaction name="ia5372" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" variable="pr1547"/>
+			<InteractionElementReference purpose="target" ref="ve5086" variable="pr1547"/>
+		</Interaction>
+		<Interaction name="ia5373" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" variable="pr1541"/>
+			<InteractionElementReference purpose="target" ref="ve5086" variable="pr1541"/>
+		</Interaction>
+	</Interactions>
+	<MediaSchemes>
+		<MediaScheme name="ms1">
+			<BaseStylesheetResource file="basems1.css" theme="opal"/>
+			<StylesheetFile file="ms1.css"/>
+		</MediaScheme>
+	</MediaSchemes>
+	<MediaTargets>
+		<MediaTarget windowSize="default" scheme="ms1" name="mt2"/>
+		<MediaTarget windowSize="small" scheme="ms1" name="mt3"/>
+		<MediaTarget windowSize="medium" scheme="ms1" name="mt4"/>
+		<MediaTarget windowSize="large" scheme="ms1" name="mt5"/>
+	</MediaTargets>
+	<Properties>
+		<Property key="displayDataSource">ds1108</Property>
+		<Property key="loadedFromXML">true</Property>
+		<Property key="ReportPackagesServiceVersion">Viya4 2025.03</Property>
+		<Property key="ReportDataServiceVersion">Viya4 2025.03</Property>
+	</Properties>
+	<Groupings>
+		<Grouping outputType="string" name="gr3271">
+			<GroupingVariables>
+				<GroupingVariable variable="var3270" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Research &amp; Evaluation&apos;</ValueExpression>
+				<TestExpression>in(${var3270,binned},&apos;Research or Evaluation of Abatement Strategy Efficacy&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>${var3270,binned}</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr4452">
+			<GroupingVariables>
+				<GroupingVariable variable="var3270" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Research &amp; Evaluation&apos;</ValueExpression>
+				<TestExpression>in(${var3270,binned},&apos;Research or Evaluation of Abatement Strategy Efficacy&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Education &amp; Training&apos;</ValueExpression>
+				<TestExpression>in(${var3270,binned},&apos;Education/Training&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>${var3270,binned}</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr4588">
+			<GroupingVariables>
+				<GroupingVariable variable="var4587" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Boys &amp; Girls Clubs In TN&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Boys &amp; Girls Clubs In Tn&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;CASA Inc&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Casa Inc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Chattanooga CARES Inc&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Chattanooga Cares Inc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Nashville CARES Council On AIDS Resource&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Nashville Cares Council On Aids Resource&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;ReVIDA Recovery Centers PC&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Revida Recovery Centers Pc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;STAND&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Stand&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;YWCA Knoxville&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Ywca Knoxville&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Coach TN&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Coach Tn&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Allied Behavioral Health Solutions LLC&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Allied Behavorial Health Solutions Llc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;National Addiction Specialists LLC&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;National Addiction Specialists Llc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Pathway Healthcare Tennessee LLC&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Pathway Healthcare Tennessee Llc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Volunteer Treatment Center LLC&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Volunteer Treatment Center, Llc&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Tennessee Charitable Care Network TCCN&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Tennessee Charitable Care Network Tccn&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Helen Ross McNabb Center Inc&apos;</ValueExpression>
+				<TestExpression>in(${var4587,binned},&apos;Helen Ross Mcnabb Center Inc&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>${var4587,binned}</ValueExpression>
+			</Other>
+		</Grouping>
+	</Groupings>
+	<DataSourceMappings>
+		<InternalDataSourceMapping source="ds3173" target="ds1108" name="dm3319">
+			<InternalColumnMapping source="bi3189" target="bi1118"/>
+		</InternalDataSourceMapping>
+	</DataSourceMappings>
+	<ExportProperties>
+		<Export destination="pdf">
+			<Property key="showCoverPage" value="true"></Property>
+			<Property key="showPageNumbers" value="true"></Property>
+		</Export>
+	</ExportProperties>
+	<History>
+	<Versions>
+		<Version key="4.36.0" lastDate="2024-08-22T00:00:00Z"/>
+		<Version key="4.43.0" lastDate="2024-10-25T00:00:00Z"/>
+		<Version key="4.50.0" lastDate="2025-07-22T00:00:00Z"/>
+	</Versions>
+	<Conversions>
+		<Conversion startVersion="4.36.0" finalVersion="4.43.0" date="2024-10-25T00:00:00Z"/>
+		<Conversion startVersion="4.43.0" finalVersion="4.50.0" date="2025-07-22T00:00:00Z"/>
+	</Conversions>
+	<Editors>
+		<Editor applicationName="VA">
+			<Revision editorVersion="2023.12" lastDate="2024-08-27T18:46:20.109Z"/>
+			<Revision editorVersion="2024.08" lastDate="2025-07-01T16:23:48.663Z"/>
+			<Revision editorVersion="2025.03" lastDate="2025-11-14T16:08:48.687Z"/>
+		</Editor>
+	</Editors>
+</History>
+	<SASReportState date="2025-11-20T18:42:16Z">
+		<VisualElements>
+			<PromptState element="ve2209"/>
+			<PromptState element="ve2233"/>
+			<PromptState element="ve3300"/>
+			<PromptState element="ve5070"/>
+			<PromptState element="ve5076"/>
+			<PromptState element="ve5099"/>
+			<PromptState element="ve5118"/>
+			<PromptState element="ve5124"/>
+		</VisualElements>
+		<View/>
+	</SASReportState>
+</SASReport>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<metadataSupplement>
+    <tables>
+        <table dataLocale="en_US" dataSources="ds1108" resourceIdentifier="'cas-shared-default','PREPDATA','COMMUNITY_GRANTS_PAYMENTS','en_US'" tableModifiedTimeStamp="2025-11-14T16:07:55.006Z">
+            <columns>
+                <column dataType="date" format="DATE9" label="import_date" xref="import_date"/>
+                <column dataType="double" format="F8." label="Contract ID" xref="contract_id"/>
+                <column dataType="string" label="App ID" xref="app_id"/>
+                <column dataType="string" label="Vendor ID" xref="vendor_id"/>
+                <column dataType="string" label="Vendor Name" xref="vendor_name"/>
+                <column dataType="double" format="COMMA15.2" label="Monetary Amount" xref="amount"/>
+                <column dataType="date" format="MMDDYY8" label="Payment Date" xref="payment_date"/>
+                <column dataType="string" label="Program" xref="Program"/>
+                <column dataType="string" label="Fund" xref="Fund"/>
+                <column dataType="string" label="county" xref="county"/>
+                <column dataType="string" label="FIPS" xref="FIPS"/>
+            </columns>
+        </table>
+        <table dataLocale="en_US" dataSources="ds3173" resourceIdentifier="'cas-shared-default','PREPDATA','GRANT_DETAIL_PAYMENT_MASTER','en_US'" tableModifiedTimeStamp="2025-11-14T16:08:03.394Z">
+            <columns>
+                <column dataType="double" format="BEST12." label="Contract ID" xref="contract_id"/>
+                <column dataType="double" format="BEST12." label="Vendor ID" xref="vendor_id"/>
+                <column dataType="string" label="Vendor Name" xref="VENDOR_NAME_PROP"/>
+                <column dataType="string" label="Project Name" xref="project_name"/>
+                <column dataType="string" label="Project Strategy" xref="project_strategy"/>
+                <column dataType="string" label="State Grand Division" xref="state_grand_division"/>
+                <column dataType="double" format="DOLLAR10.2" label=" Total Funding Amount Requested" xref="grant_funding"/>
+                <column dataType="double" format="BEST12." label="Years" xref="Years"/>
+                <column dataType="double" format="BEST12." label="AMOUNT_TOTAL" xref="AMOUNT_TOTAL"/>
+                <column dataType="double" format="BEST12." label="NUMBER_TRANSACTIONS" xref="NUMBER_TRANSACTIONS"/>
+                <column dataType="string" label="County" xref="county"/>
+                <column dataType="string" label="FIPS" xref="FIPS"/>
+                <column dataType="double" format="BEST12." label="Zip" xref="Zip"/>
+                <column dataType="string" label="Grant Cycle" xref="cycle"/>
+            </columns>
+        </table>
+    </tables>
+    <version>2</version>
+</metadataSupplement>
